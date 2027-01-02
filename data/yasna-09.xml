@@ -25,7 +25,7 @@
 
         <div type="stanza" n="1" xml:id="Y9.1">
           <ab type="avestan" xml:lang="ae-Avst">
-            𐬁𐬵𐬎𐬭𐬋 𐬨𐬀𐬰𐬛𐬃
+            𐬵𐬁𐬎𐬎𐬀𐬥𐬌𐬱 𐬁 𐬭𐬀𐬙𐬏𐬨 𐬁 𐬵𐬀𐬊𐬨𐬋 𐬎𐬞𐬁𐬌𐬙 𐬰𐬀𐬭𐬀𐬚𐬎𐬱𐬙𐬭𐬆𐬨
           </ab>
           <ab type="transliteration" xml:lang="ae-Latn">
             hāuuaniš ā ratūm ā haomō upāit zaraθuštrəm
@@ -35,6 +35,66 @@
           </ab>
           <ab type="translation" xml:lang="fa">
             در هنگامه‌ی هاون (بامداد)، هوم نزد زرتشت آمد.
+          </ab>
+        </div>
+
+        <div type="stanza" n="2" xml:id="Y9.2">
+          <ab type="avestan" xml:lang="ae-Avst">
+            𐬁𐬙𐬭𐬆𐬨 𐬞𐬀𐬌𐬭𐬌 𐬨𐬀𐬊𐬰𐬛𐬀𐬙𐬀 𐬔𐬁𐬚𐬃𐬱𐬗𐬁 𐬯𐬭𐬁𐬎𐬎𐬀𐬌𐬌𐬀𐬥𐬙𐬆𐬨
+          </ab>
+          <ab type="transliteration" xml:lang="ae-Latn">
+            ātrəm pairi yaoždātəm gāθā̊sca srāuuaiiantəm
+          </ab>
+          <ab type="translation" xml:lang="en">
+            While he was cleansing the fire and chanting the Gathas.
+          </ab>
+          <ab type="translation" xml:lang="fa">
+            در حالی که او پیرامون آتش را پاک می‌کرد و گاهان را می‌سرود.
+          </ab>
+        </div>
+
+        <div type="stanza" n="3" xml:id="Y9.3">
+          <ab type="avestan" xml:lang="ae-Avst">
+            𐬁 𐬛𐬌𐬨 𐬞𐬆𐬭𐬆𐬯𐬀𐬙 𐬰𐬀𐬭𐬀𐬚𐬎𐬱𐬙𐬭𐬋 𐬐𐬋 𐬥𐬀𐬭𐬆 𐬀𐬵𐬌
+          </ab>
+          <ab type="transliteration" xml:lang="ae-Latn">
+            ā dim pərəsāt zaraθuštrō kō narə ahi
+          </ab>
+          <ab type="translation" xml:lang="en">
+            Then Zarathustra asked him: Who are you, O man?
+          </ab>
+          <ab type="translation" xml:lang="fa">
+            آنگاه زرتشت از او پرسید: ای مرد، تو کیستی؟
+          </ab>
+        </div>
+
+        <div type="stanza" n="4" xml:id="Y9.4">
+          <ab type="avestan" xml:lang="ae-Avst">
+            𐬀𐬀𐬙 𐬨𐬉 𐬀𐬉𐬨 𐬞𐬀𐬌𐬙𐬌 𐬀𐬊𐬑𐬙𐬀 𐬵𐬀𐬊𐬨𐬋 𐬀𐬱𐬀𐬎𐬎𐬀 𐬛𐬏𐬭𐬀𐬊𐬱𐬀
+          </ab>
+          <ab type="transliteration" xml:lang="ae-Latn">
+            āat mē aēm paiti aoxta haomō ašauua dūraoša
+          </ab>
+          <ab type="translation" xml:lang="en">
+            Then he answered me: I am Haoma, the righteous, who keeps death far away.
+          </ab>
+          <ab type="translation" xml:lang="fa">
+            آنگاه او به من پاسخ داد: من هوم هستم، اشون (راستکار) و دوردارنده‌ی مرگ.
+          </ab>
+        </div>
+
+        <div type="stanza" n="5" xml:id="Y9.5">
+          <ab type="avestan" xml:lang="ae-Avst">
+            𐬀𐬰𐬆𐬨 𐬀𐬵𐬨𐬌 𐬰𐬀𐬭𐬀𐬚𐬎𐬱𐬙𐬭𐬀 𐬵𐬀𐬊𐬨𐬋 𐬀𐬱𐬀𐬎𐬎𐬀 𐬛𐬏𐬭𐬀𐬊𐬱𐬀
+          </ab>
+          <ab type="transliteration" xml:lang="ae-Latn">
+            azəm ahmi zaraθuštra haomō ašauua dūraoša
+          </ab>
+          <ab type="translation" xml:lang="en">
+            O Zarathustra, I am Haoma, the righteous, who keeps death afar.
+          </ab>
+          <ab type="translation" xml:lang="fa">
+            ای زرتشت، من هوم اشونِ دوردارنده‌ی مرگ هستم.
           </ab>
         </div>
 
