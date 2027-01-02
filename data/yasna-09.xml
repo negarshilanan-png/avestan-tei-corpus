@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Yasna 9 (Hōm Yašt) - Stanzas 1 to 5</title>
+        <respStmt>
+          <resp>Digital encoding and annotation</resp>
+          <name>Avestan Corpus Project</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <p>Encoded for the avestan-tei-corpus portfolio project based on TITUS text.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>TITUS (Thesaurus Indogermanischer Text- und Sprachmaterialien) - Avesta, Yasna 9.</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+
+  <text>
+    <body>
+      <div type="chapter" n="9" xml:id="Y9">
+        <head>Yasna 9</head>
+
+        <div type="stanza" n="1" xml:id="Y9.1">
+          <ab type="avestan" xml:lang="ae-Avst">
+            𐬁𐬵𐬎𐬭𐬋 𐬨𐬀𐬰𐬛𐬃
+          </ab>
+          <ab type="transliteration" xml:lang="ae-Latn">
+            hāuuaniš ā ratūm ā haomō upāit zaraθuštrəm
+          </ab>
+          <ab type="translation" xml:lang="en">
+            At the morning hour, Haoma came to Zarathustra.
+          </ab>
+          <ab type="translation" xml:lang="fa">
+            در هنگامه‌ی هاون (بامداد)، هوم نزد زرتشت آمد.
+          </ab>
+        </div>
+
+      </div>
+    </body>
+  </text>
+</TEI>
