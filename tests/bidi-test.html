@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Avestan RTL/LTR Test</title>
+  <style>
+    body { font-family: sans-serif; padding: 2rem; line-height: 1.8; }
+    .card { border: 1px solid #ccc; padding: 1rem; border-radius: 8px; max-width: 600px; }
+    .avestan {
+      direction: rtl;
+      font-family: "Noto Sans Avestan", "Ahura Mazda", serif;
+      font-size: 1.6rem;
+      margin-bottom: 0.5rem;
+    }
+    .latin {
+      direction: ltr;
+      font-family: "Gentium Plus", Georgia, serif;
+      font-size: 1.1rem;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="avestan" dir="rtl">𐬀𐬵𐬎𐬭𐬋 𐬨𐬀𐬰𐬛𐬃</div>
+    <div class="latin" dir="ltr">ahurō mazdā̊ (Yasna 9)</div>
+  </div>
+</body>
+</html>
